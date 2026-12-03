@@ -314,12 +314,20 @@ button.pill-button[hidden] { display: none; }
    main h2 is here for links to a section's own id, e.g. resources.html#profs. */
 .noteref, .endnotes li, main h2 { scroll-margin-top: calc(var(--bar-height) + 1em); }
 
-/* ---- embedded google calendar ---- */
+/* ---- embedded calendars (google on bulletin, luma on calendar) ---- */
 .calendar-embed {
   display: block;
   width: 100%;
   height: 600px;
   border: 0;
+}
+/* luma paints its own white panel, so a hairline and a soft corner frame it
+   against the off-white page the way the announcement cards are framed */
+.luma-embed {
+  box-sizing: border-box;
+  border: 1px solid var(--rule);
+  border-radius: 10px;
+  background: #fff;
 }
 
 /* ---- sponsor logos ---- */
