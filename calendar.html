@@ -12,6 +12,7 @@
       safety programming and supports students pursuing careers in the field."
     />
     <script src="bar-fade.js" defer></script>
+    <script src="copy-button.js" defer></script>
   </head>
   <body>
     <header class="topbar">
@@ -104,8 +105,37 @@
             >Our events are open to all NYU students and faculty. We may be able
             to arrange guest access for some non-NYU attendees, but cannot
             guarantee it. See our <a href="/bulletin">Bulletin board</a>
-            for other AI safety events in NYC.
+            for other AI safety events in NYC. Subscribe via iCal:
           </i>
+        </p>
+        <p>
+          <a
+            class="pill-button"
+            href="https://www.google.com/calendar/render?cid=http%3A%2F%2Fapi.luma.com%2Fics%2Fget%3Fentity%3Dcalendar%26id%3Dcal-6jhfiNwin6UKtyl"
+            target="_blank"
+            rel="noopener"
+            >Google Calendar</a
+          >
+          <a
+            class="pill-button"
+            href="https://outlook.office.com/calendar/0/addfromweb/?url=webcal%3A%2F%2Fapi.luma.com%2Fics%2Fget%3Fentity%3Dcalendar%26id%3Dcal-6jhfiNwin6UKtyl"
+            target="_blank"
+            rel="noopener"
+            >Outlook Calendar</a
+          >
+          <a
+            class="pill-button"
+            href="webcal://api.luma.com/ics/get?entity=calendar&amp;id=cal-6jhfiNwin6UKtyl"
+            >Apple Calendar</a
+          >
+          <button
+            type="button"
+            class="pill-button"
+            data-copy="https://api.luma.com/ics/get?entity=calendar&amp;id=cal-6jhfiNwin6UKtyl"
+            hidden
+          >
+            Copy URL
+          </button>
         </p>
 
         <iframe
