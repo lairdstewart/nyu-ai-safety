@@ -270,7 +270,8 @@ main h1 {
 button.pill-button { font-family: inherit; line-height: inherit; cursor: pointer; }
 button.pill-button[hidden] { display: none; }
 .pill-button:hover,
-.pill-button:focus-visible {
+.pill-button:focus-visible,
+.pill-button.is-active {
   background: #333333;
   color: #fff;
 }
