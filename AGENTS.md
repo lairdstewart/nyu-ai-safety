@@ -1,1 +1,2 @@
-Format using `prettier --write <file>`
+- Format using `prettier --write <file>`
+- Use human-readable branch names
