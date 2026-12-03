@@ -12,6 +12,7 @@
       safety programming and supports students pursuing careers in the field."
     />
     <script src="bar-fade.js" defer></script>
+    <script src="copy-button.js" defer></script>
   </head>
   <body>
     <header class="topbar">
@@ -71,7 +72,35 @@
             <a href="mailto:nyuaisafety@gmail.com">nyuaisafety@gmail.com</a>.
           </i>
         </p>
-        <p></p>
+        <p>
+          <a
+            class="pill-button"
+            href="https://accounts.google.com/AccountChooser?continue=https%3A%2F%2Fcalendar.google.com%2Fcalendar%2Fr%3Fcid%3Dedef7eb87488673bc8d52a06ddd48d5387784d44e18c08707dd281400ee6d22c%2540group.calendar.google.com"
+            target="_blank"
+            rel="noopener"
+            >Google Calendar</a
+          >
+          <a
+            class="pill-button"
+            href="https://outlook.office.com/calendar/0/addfromweb/?url=webcal%3A%2F%2Fcalendar.google.com%2Fcalendar%2Fical%2Fedef7eb87488673bc8d52a06ddd48d5387784d44e18c08707dd281400ee6d22c%2540group.calendar.google.com%2Fpublic%2Fbasic.ics"
+            target="_blank"
+            rel="noopener"
+            >Outlook Calendar</a
+          >
+          <a
+            class="pill-button"
+            href="webcal://calendar.google.com/calendar/ical/edef7eb87488673bc8d52a06ddd48d5387784d44e18c08707dd281400ee6d22c%40group.calendar.google.com/public/basic.ics"
+            >Apple Calendar</a
+          >
+          <button
+            type="button"
+            class="pill-button"
+            data-copy="https://calendar.google.com/calendar/ical/edef7eb87488673bc8d52a06ddd48d5387784d44e18c08707dd281400ee6d22c%40group.calendar.google.com/public/basic.ics"
+            hidden
+          >
+            Copy URL
+          </button>
+        </p>
         <iframe
           class="calendar-embed"
           src="https://calendar.google.com/calendar/embed?height=600&wkst=1&ctz=America%2FNew_York&showPrint=0&mode=AGENDA&showTz=0&showCalendars=0&showTabs=0&showNav=0&showTitle=0&showDate=0&src=ZWRlZjdlYjg3NDg4NjczYmM4ZDUyYTA2ZGRkNDhkNTM4Nzc4NGQ0NGUxOGMwODcwN2RkMjgxNDAwZWU2ZDIyY0Bncm91cC5jYWxlbmRhci5nb29nbGUuY29t&color=%2333b679"
