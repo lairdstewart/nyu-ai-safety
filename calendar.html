@@ -79,9 +79,37 @@
         >
         <a
           class="pill-button"
-          href="webcal://calendar.google.com/calendar/ical/nyuaisafety%40gmail.com/public/basic.ics"
-          >iCal (Apple/Outlook)</a
+          href="https://outlook.live.com/calendar/0/addfromweb?url=https%3A%2F%2Fcalendar.google.com%2Fcalendar%2Fical%2Fnyuaisafety%2540gmail.com%2Fpublic%2Fbasic.ics&name=NYU%20AI%20Safety%20Association"
+          target="_blank"
+          rel="noopener"
+          >Outlook Calendar</a
         >
+        <a
+          class="pill-button"
+          href="webcal://calendar.google.com/calendar/ical/nyuaisafety%40gmail.com/public/basic.ics"
+          >Apple Calendar</a
+        >
+        <button type="button" class="pill-button" id="copy-ics" hidden>
+          Copy URL
+        </button>
+        <script>
+          (() => {
+            const button = document.getElementById("copy-ics");
+            if (!navigator.clipboard) return;
+            button.hidden = false;
+            button.addEventListener("click", async () => {
+              try {
+                await navigator.clipboard.writeText(
+                  "https://calendar.google.com/calendar/ical/nyuaisafety%40gmail.com/public/basic.ics",
+                );
+                button.textContent = "Copied";
+              } catch {
+                button.textContent = "Copy failed";
+              }
+              setTimeout(() => (button.textContent = "Copy URL"), 2000);
+            });
+          })();
+        </script>
         <iframe
           class="calendar-embed"
           src="https://calendar.google.com/calendar/embed?height=600&wkst=1&ctz=America%2FNew_York&showPrint=0&mode=AGENDA&showTz=0&showCalendars=0&showTabs=0&showNav=0&showTitle=0&showDate=0&src=bnl1YWlzYWZldHlAZ21haWwuY29t&color=%23ad1457"

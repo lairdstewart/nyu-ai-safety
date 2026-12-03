@@ -266,6 +266,9 @@ main h1 {
   white-space: nowrap;
   transition: background-color 0.2s, color 0.2s;
 }
+/* the same pill on a <button>, which doesn't inherit the page's font */
+button.pill-button { font-family: inherit; line-height: inherit; cursor: pointer; }
+button.pill-button[hidden] { display: none; }
 .pill-button:hover,
 .pill-button:focus-visible {
   background: #333333;
