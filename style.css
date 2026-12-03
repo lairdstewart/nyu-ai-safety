@@ -318,6 +318,11 @@ main h1 {
   border: 0;
 }
 
+/* the iCal address: long and unbroken, so let it wrap anywhere rather than
+   push the page sideways on a phone */
+.calendar-url code { overflow-wrap: anywhere; margin-right: 0.5em; }
+.calendar-url button { font: inherit; font-size: 0.85em; cursor: pointer; }
+
 /* ---- sponsor logos ---- */
 /* Each logo's flex-grow is its aspect ratio, so the widths land in proportion
    and the three wordmarks all come out the same height at any column width. */

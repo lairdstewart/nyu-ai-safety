@@ -76,6 +76,55 @@
           frameborder="0"
           scrolling="no"
         ></iframe>
+
+        <h2 id="subscribe">Subscribe</h2>
+        <p>
+          The button in the calendar above adds it to whichever Google account
+          you are signed in to. To pick the account, or to use another calendar
+          app, use one of these instead:
+        </p>
+        <ul>
+          <li>
+            <a
+              href="https://accounts.google.com/AccountChooser?continue=https%3A%2F%2Fcalendar.google.com%2Fcalendar%2Fr%3Fcid%3Dnyuaisafety%2540gmail.com"
+              >Google Calendar</a
+            >, choosing the account
+          </li>
+          <li>
+            <a
+              href="webcal://calendar.google.com/calendar/ical/nyuaisafety%40gmail.com/public/basic.ics"
+              >Apple Calendar or Outlook</a
+            >
+          </li>
+        </ul>
+        <p>Or add this address to any calendar app by hand:</p>
+        <p class="calendar-url">
+          <code id="ics-url"
+            >https://calendar.google.com/calendar/ical/nyuaisafety%40gmail.com/public/basic.ics</code
+          >
+          <button type="button" id="copy-ics" hidden>Copy</button>
+        </p>
+        <p>
+          In Google Calendar, that is <i>Other calendars</i> &rarr;
+          <i>+</i> &rarr; <i>From URL</i>.
+        </p>
+        <script>
+          (() => {
+            const button = document.getElementById("copy-ics");
+            if (!navigator.clipboard) return;
+            button.hidden = false;
+            button.addEventListener("click", async () => {
+              const url = document.getElementById("ics-url").textContent;
+              try {
+                await navigator.clipboard.writeText(url);
+                button.textContent = "Copied";
+              } catch {
+                button.textContent = "Copy failed";
+              }
+              setTimeout(() => (button.textContent = "Copy"), 2000);
+            });
+          })();
+        </script>
       </main>
     </div>
   </body>
