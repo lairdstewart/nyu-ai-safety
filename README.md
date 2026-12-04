@@ -31,7 +31,7 @@ newsletter/ contains html templates for the newsletter. To send a newsletter
 
 1. Install Thunderbird, log into nyuaisafety@gmail.com account
 2. Install mail merge plugin
-3. Update email list with new entries from Airtable
+3. Update email list with new entries from Airtable, Engage, Luma
 4. Download email list as .csv
 5. Make a copy of ./newsletter/weekly-bulletin-template-v2.html and Change local
    path of logo to absolute path (e.g.,
@@ -43,7 +43,7 @@ newsletter/ contains html templates for the newsletter. To send a newsletter
 9. Click the mail merge button in the top right
 10. Select Source: CSV > select the email list file
 11. Keep Deliver Mode to "Send Later"
-12. Click send, then confirm
+12. Click "Send", then "Start"
 13. In Local Folders > Outbox, confirm that the messages look correct
 14. File --> send unsent messages
 
