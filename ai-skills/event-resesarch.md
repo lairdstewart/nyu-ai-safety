@@ -1,24 +1,59 @@
+<!-- AGENTS: DO NOT EDIT -->
+
 # NYC AI Safety Event Research
+
+## Overview
+
+A weekly research task to find AI Safety events of interest to people in NYC.
+Qualifying events will be placed on the NYU AI Safety Association's public
+bulletin board of AI safety events.
+
+If any of these instructions become outdated or broken, please make this known
+in the deliverable. If you find new organizations or calendars to add to the
+resource list above include those as well. If you encounter any roadblocks
+during the task (e.g., cannot access web search) please report these so they
+can be fixed for the next week.
+
+## Event Criteria
 
 Search for events about AI safety in the coming month (30 days). Events must
 either be in person in Manhattan/Brooklyn OR online events hosted by a
-Manhattan/Brooklyn based organization. Follow this definition of AI safety: "AI
-safety is an interdisciplinary field concerned with realizing the benefits from
-artificial intelligence while preventing accidents, misuse, or other harmful
-consequences. The field is particularly concerned with existential risks posed
-by advanced AI systems." Only include events which aren't already in the
-"Bulletin" calendar of nyuaisafety@gmail.com. Do the research how you see fit.
-Please be thorough. Include the following resources in your search:
+Manhattan/Brooklyn based organization. Only include events which aren't already
+in the "Bulletin" calendar of nyuaisafety@gmail.com. Do not include canceled
+events.
+
+## Definition of AI Safety
+
+Follow this definition of AI safety: "AI safety is an interdisciplinary field
+concerned with realizing the benefits from artificial intelligence while
+preventing accidents, misuse, or other harmful consequences. The field is
+particularly concerned with existential risks posed by advanced AI systems."
+Note that this definition intentionally does not include "responsible" or
+"trustworthy AI".
+
+## Required sources
 
 - Collider: https://luma.com/user/usr-wBD3HCrBjz8KgEG
 - EA NYC: https://luma.com/calendar/cal-vnPGs6DwV4F2m8X
 - NYU Center for Mind, Ethics, and Policy: https://nonhumanminds.org/events/
 
+Note that the research should go well beyond these sources. These are the bare
+minimum.
+
+## Deliverable
+
 Please send an email from nyuaisafety@gmail.com to itself with your findings.
-Provide a simple bullet list with a URL link to the event and a one sentence
-description. If you don't find any events, still send the email, just say that
+Provide list of the events, each with:
+
+- Date and location
+- Event URL
+- Brief description
+- How or where you found the event
+
+If you don't find any events, still send the email, just say that
 no events were found.
 
-If any of these instructions become outdated or broken, please make this known
-in the email. If you find new organizations or calendars to add to the resource
-list above include those in the email as well.
+## Other notes
+
+If you find the event via an aggregator, double check the primary source event
+link that the date and time line up and that the event is not canceled.
