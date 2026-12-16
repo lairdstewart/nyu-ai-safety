@@ -33,6 +33,7 @@ Note that this definition intentionally does not include "responsible" or
 
 ## Starting sources
 
+- The bulletin calendar: look up the hosts of previous events
 - Collider: https://luma.com/user/usr-wBD3HCrBjz8KgEG
 - EA NYC: https://luma.com/calendar/cal-vnPGs6DwV4F2m8X
 - NYU Center for Mind, Ethics, and Policy: https://nonhumanminds.org/events/
