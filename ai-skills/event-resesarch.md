@@ -31,14 +31,44 @@ particularly concerned with existential risks posed by advanced AI systems."
 Note that this definition intentionally does not include "responsible" or
 "trustworthy AI".
 
-## Required sources
+## Starting sources
 
 - Collider: https://luma.com/user/usr-wBD3HCrBjz8KgEG
 - EA NYC: https://luma.com/calendar/cal-vnPGs6DwV4F2m8X
 - NYU Center for Mind, Ethics, and Policy: https://nonhumanminds.org/events/
+- R.A.D. Collective: https://radnyc.net/
 
 Note that the research should go well beyond these sources. These are the bare
 minimum.
+
+## Starting search terms
+
+- safety
+- alignment
+- control
+- risk
+- policy
+- governance
+- coordination
+- pause
+- freeze
+- existential risk
+- x-risk
+- superintelligence
+- frontier
+- recursive self-improvement
+- rally
+- protest
+- march
+- RAISE Act
+- digital minds
+- biosecurity
+- interpretability
+- welfare
+
+Combine these terms with AI, NYC, etc. as necessary. Note that this list is only
+to provide you directional guidance, not be the end-all list. Your research
+should go beyond these terms.
 
 ## Deliverable
 
