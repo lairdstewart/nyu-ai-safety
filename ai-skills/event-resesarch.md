@@ -37,11 +37,11 @@ Note that this definition intentionally does not include "responsible" or
 - Collider: https://luma.com/user/usr-wBD3HCrBjz8KgEG
 - EA NYC: https://luma.com/calendar/cal-vnPGs6DwV4F2m8X
 - NYU Center for Mind, Ethics, and Policy: https://nonhumanminds.org/events/
-- R.A.D. Collective: https://luma.com/radcollectivenyc (the calendar embedded
-  on https://radnyc.net/)
+- R.A.D. Collective: https://luma.com/radcollectivenyc
 - ControlAI NYC: https://luma.com/user/usr-GUGtcy5GEHcdu1a
-- NYC AI Governance & Safety (Meetup):
-  https://www.meetup.com/nyc-ai-governance-safety/
+- NYC AI Governance & Safety: https://www.meetup.com/nyc-ai-governance-safety/
+- NYC AI Governance and Safety:
+  https://luma.com/calendar/cal-hZbR2a9rDiQAFVl?period=past
 
 Note that the research should go well beyond these sources. These are the bare
 minimum.
