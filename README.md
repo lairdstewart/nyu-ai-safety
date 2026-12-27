@@ -25,15 +25,19 @@ To test
 
 # Newsletter
 
-## Sending a newsletter
+## Sending a newsletter w/ Thunderbird
 
-newsletter/ contains html templates for the newsletter. To send a newsletter
+`newsletter/` contains an email HTML template. Gmail's API doesn't allow Thunderbird
+to send a message to more than 100 recipients at a time. You can either send messages
+in batches of 100 or use the mail merge plugin.
 
 1. Install Thunderbird, log into nyuaisafety@gmail.com account
 2. Install mail merge plugin
-3. Update email list with new entries from Airtable, Engage, Luma
-4. Download email list as .csv
-5. Make a copy of ./newsletter/weekly-bulletin-template-v2.html and Change local
+3. Update the [email
+   list](https://docs.google.com/spreadsheets/d/11anDBIWIx0BP6cvXB86axTuoH3E7yWhyhp-QXZRInpg/edit?gid=1590369501#gid=1590369501)
+   with new entries from Airtable, Engage, Luma
+4. Download the Google Sheets as .csv
+5. Make a copy of ./newsletter/email-template.html and change the local
    path of logo to absolute path (e.g.,
    file:///Users/foo/rectangle-white-purple-background.png)
 6. Create a new email with {{Email}} in "To" field
