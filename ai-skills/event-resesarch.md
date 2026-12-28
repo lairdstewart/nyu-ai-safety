@@ -16,11 +16,12 @@ can be fixed for the next week.
 
 ## Event Criteria
 
-Search for events about AI safety in the coming month (30 days). Events must
-either be in person in Manhattan/Brooklyn OR online events hosted by an
-established institution headquartered in Manhattan/Brooklyn (e.g., an NYU
-academic center, NYC EA). Only include events which aren't already in the
-"Bulletin" calendar of nyuaisafety@gmail.com. Do not include canceled events.
+Events must be upcoming, in-person and related to AI safety. Small events like
+evening lectures must be within 45 minutes public transport of NYU's Washington
+Square campus. Bigger events like day-long conferences must be within 3-hours
+(i.e., Princeton and Philadelphia are close enough, but Boston is too far) Only
+include events which aren't already in the "Bulletin" calendar of
+nyuaisafety@gmail.com. Do not include canceled events.
 
 ## Definition of AI Safety
 
@@ -39,10 +40,10 @@ Note that this definition intentionally does not include "responsible" or
 - NYU Center for Mind, Ethics, and Policy: https://nonhumanminds.org/events/
 - R.A.D. Collective: https://luma.com/radcollectivenyc
 - ControlAI NYC: https://luma.com/user/usr-GUGtcy5GEHcdu1a
-- NYC AI Governance & Safety: https://www.meetup.com/nyc-ai-governance-safety/
 - NYC AI Governance and Safety:
   https://luma.com/calendar/cal-hZbR2a9rDiQAFVl?period=past
 - NYU Center for Mind, Ethics, and Policy https://nonhumanminds.org/
+- https://aisafety.com/events
 
 Note that the research should go well beyond these sources. These are the bare
 minimum.
