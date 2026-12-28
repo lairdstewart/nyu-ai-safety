@@ -1,20 +1,27 @@
 <!-- AGENTS: DO NOT EDIT -->
 
-# NYC AI Safety Event Research
+# Bulletin Board Update
 
 ## Overview
 
-A weekly research task to find AI Safety events of interest to people in NYC.
-Qualifying events will be placed on the NYU AI Safety Association's public
-bulletin board of AI safety events.
+NYU AI Safety Association manages a public bulletin of in-person events about AI
+safety in the NYC area. This task serves to keep the bulletin up to date. The
+task has three steps
 
-If any of these instructions become outdated or broken, please make this known
-in the deliverable. If you find new organizations or calendars to add to the
-resource list above include those as well. If you encounter any roadblocks
-during the task (e.g., cannot access web search) please report these so they
-can be fixed for the next week.
+1. Update existing events (e.g., update if time changes or remove if canceled)
+2. Discover new events to add to the bulletin
+3. Send an email report
 
-## Event Criteria
+## Step 1. Update Existing Events
+
+Go through the existing events on the calendar, visit their event web-pages and
+confirm that they have not been cancled, rescheduled, the location has changed,
+etc. If any event descriptions are out-of date, fix them. Remove any canceled
+events.
+
+## Step 2. New Event Discovery
+
+### Event Criteria
 
 Events must be upcoming, in-person and related to AI safety. Small events like
 evening lectures must be within 45 minutes public transport of NYU's Washington
@@ -23,7 +30,7 @@ Square campus. Bigger events like day-long conferences must be within 3-hours
 include events which aren't already in the "Bulletin" calendar of
 nyuaisafety@gmail.com. Do not include canceled events.
 
-## Definition of AI Safety
+### Definition of AI Safety
 
 Follow this definition of AI safety: "AI safety is an interdisciplinary field
 concerned with realizing the benefits from artificial intelligence while
@@ -32,7 +39,7 @@ particularly concerned with existential risks posed by advanced AI systems."
 Note that this definition intentionally does not include "responsible" or
 "trustworthy AI".
 
-## Starting sources
+### Starting sources
 
 - The bulletin calendar: look up the hosts of previous events
 - Collider: https://luma.com/user/usr-wBD3HCrBjz8KgEG
@@ -48,7 +55,7 @@ Note that this definition intentionally does not include "responsible" or
 Note that the research should go well beyond these sources. These are the bare
 minimum.
 
-## Starting search terms
+### Starting search terms
 
 - safety
 - alignment
@@ -77,20 +84,26 @@ Combine these terms with AI, NYC, etc. as necessary. Note that this list is only
 to provide you directional guidance, not be the end-all list. Your research
 should go beyond these terms.
 
-## Deliverable
+### Other notes
+
+If you find the event via an aggregator, double check the primary source event
+link that the date and time line up and that the event is not canceled.
+
+## Step 3. Email Deliverable
 
 Please send an email from nyuaisafety@gmail.com to itself with your findings.
-Provide list of the events, each with:
+Provide list of the new/updated events, each with:
 
 - Date and location
 - Event URL
 - Brief description
 - How or where you found the event
 
-If you don't find any events, still send the email, just say that
-no events were found.
+If you don't find or update any events, still send the email, just say that no
+events were found.
 
-## Other notes
-
-If you find the event via an aggregator, double check the primary source event
-link that the date and time line up and that the event is not canceled.
+If any of these instructions become outdated or broken, please make this known.
+If you find new organizations or calendars to add to the resource list above
+include those as well. If you encounter any roadblocks during the task (e.g.,
+cannot access web search) please report these so they can be fixed for the next
+week.
