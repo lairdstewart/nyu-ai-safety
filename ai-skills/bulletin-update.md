@@ -15,7 +15,7 @@ task has three steps
 ## Step 1. Update Existing Events
 
 Go through the existing events on the calendar, visit their event web-pages and
-confirm that they have not been cancled, rescheduled, the location has changed,
+confirm that they have not been canceled, rescheduled, the location has changed,
 etc. If any event descriptions are out-of date, fix them. Remove any canceled
 events.
 
